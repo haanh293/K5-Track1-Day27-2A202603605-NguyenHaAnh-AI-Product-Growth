@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Độ phẳng đường giữ chân sau tuần 4 (W4→W6), đợt mới nhất (Đợt 3 sau chiến dịch quảng cáo lớn) đang rơi 7 điểm % (W4 20% → W6 13%), màu ĐỎ (trong khi Đợt 1–2 đều ổn định ở mức 2 điểm %).
+- Luật chạy đầu tiên: Luật 3 ⏹ (cho O2), vì tháng đầu có 9.000 người dùng miễn phí và 610 người trả tiền đẩy tỷ lệ chi phí AI nhóm miễn phí ÷ doanh thu trả tiền lên 37,3% (22,5 triệu ÷ 60,39 triệu), vượt ngưỡng đỏ > 36% trong đủ 1 tháng với 610 khách (còn Luật 1 ⏹ cho L1 chưa chạy vì mới đỏ 1 đợt, chưa đủ 2 đợt liên tiếp).
+- Tôi sẽ KHÔNG: Không tiếp tục đốt tiền quảng cáo chạy theo số lượng đăng ký miễn phí (9.000 tài khoản miễn phí đang tốn 22,5 triệu tiền AI/tháng) và không hạ chất lượng mô hình AI của người trả tiền để lấy tiền nuôi nhóm miễn phí.
